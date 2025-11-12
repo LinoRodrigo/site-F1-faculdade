@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton+SC&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jacquard+12&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Pixelify+Sans&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Tiny5&display=swap');
+
+
+/* ======= CONFIGURAÇÕES GERAIS ======= */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+
+
+/* ======= NAVBAR ======= */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  z-index: 1000;
+}
+
+nav .logo {
+  font-family: 'Times New Roman', serif;
+  font-size: 1.5em;
+  color: white;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+}
+
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+
+/* ======= HEADER ======= */
+header.bannerr {
+  position: relative;
+  height: 80vh;
+  background:  center/cover no-repeat;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  margin-top: 60px; /* espaço pro nav */
+  margin-bottom: 60px;
+}
+
+header.bannerr .overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+header.bannerr h1 {
+  position: relative;
+  font-family: 'Times New Roman', serif;
+  font-size: 4em;
+  letter-spacing: 3px;
+  color: white;
+  z-index: 2;
+  margin-left: 50px;
+  margin-top: 100px;
+}
+
+/* ===== AJUSTE DO BANNER ===== */
+.banner {
+  width: 100%;
+  height: 700px;          /* define um tamanho fixo pro banner */
+  object-fit: cover;      /* corta proporcionalmente sem distorcer */
+  display: block;
+  margin: 0 auto;
+}
+
+
+/* ======= CONTEÚDO ======= */
+section.content {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 0 20px;
+  line-height: 1.7;
+}
+
+.images-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.images-row img {
+  width: 300px;
+  border-radius: 8px;
+}
+
+.text-img {
+  max-width: 300px;
+  text-align: justify;
+}
+
+/* ======= DIVISORES ======= */
+.divider {
+  border-bottom: 2px solid #fff;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.divider h2 {
+  margin-bottom: 20px;
+  font-family: 'Times New Roman', serif;
+  font-size: 2em;
+}
+
+/* ======= FOOTER ======= */
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #555;
+  color: #bbb;
+}
